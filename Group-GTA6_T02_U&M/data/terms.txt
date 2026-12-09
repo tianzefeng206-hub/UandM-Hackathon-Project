@@ -1,0 +1,25 @@
+# malayWord|englishWord   (Malay words are changed to English before searching, so both languages match)
+dewan|hall
+kuliah|lecture
+lecturer|lecture
+bilik|room
+makmal|lab
+laboratory|lab
+mikro|micro
+lanjutan|advanced
+komputer|computer
+fakulti|faculty
+sains|science
+teknologi|technology
+maklumat|information
+blok|block
+aras|level
+tingkat|level
+floor|level
+mesyuarat|meeting
+pelajar|student
+utama|main
+wanita|women
+lelaki|men
+surau|prayer
+pintu|entrance

@@ -1,0 +1,32 @@
+# id|nameEN|nameMS|alias1;alias2|buildingCode|floor|access|step1;step2;step3
+# FSKTM rooms: names from fsktm.um.edu.my; locations from the FSKTM Freshmen Guidebook floor plans (2020/21) and OpenStreetMap - check on site.
+DK1|Lecture Hall 1|Dewan Kuliah 1|DK 1;Lecturer Hall 1|FSKTM-DK|1|Step-free|Enter FSKTM Block B (M15) from the inner road;Walk into the round lecture-hall wing (Dewan Kuliah) on the west side of Block B;DK1 is on Level 1 - follow the signs to Dewan Kuliah 1
+DK2|Lecture Hall 2|Dewan Kuliah 2|DK 2;Lecturer Hall 2|FSKTM-DK|1|Step-free|Enter FSKTM Block B (M15) from the inner road;Walk into the round lecture-hall wing (Dewan Kuliah) on the west side of Block B;DK2 is on Level 1, next to DK1
+MM2|Micro Computer Lab 2|Makmal Mikro 2|MM 2;Lab 2|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);MM2 is on Level 1 with the other micro labs (open space and VDI lab)
+MM4|Micro Computer Lab 4|Makmal Mikro 4|MM 4;Lab 4|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);MM4 is on Level 1 with the other micro labs
+MM5|Micro Computer Lab 5|Makmal Mikro 5|MM 5;Lab 5|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);MM5 is on Level 1 with the other micro labs
+MM6|Micro Computer Lab 6|Makmal Mikro 6|MM 6;Lab 6|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);MM6 is on Level 1 with the other micro labs
+BT1|Tutorial Room 1|Bilik Tutorial 1|BT 1;TR1|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);The tutorial rooms BT1 to BT5 are on Level 1
+BT2|Tutorial Room 2|Bilik Tutorial 2|BT 2;TR2|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);The tutorial rooms BT1 to BT5 are on Level 1
+BT3|Tutorial Room 3|Bilik Tutorial 3|BT 3;TR3|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);The tutorial rooms BT1 to BT5 are on Level 1
+BT4|Tutorial Room 4|Bilik Tutorial 4|BT 4;TR4|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);The tutorial rooms BT1 to BT5 are on Level 1
+BT5|Tutorial Room 5|Bilik Tutorial 5|BT 5;TR5|FSKTM-B|1|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);The tutorial rooms BT1 to BT5 are on Level 1
+BS3|Seminar Room 3|Bilik Seminar 3|BS 3;SR3|FSKTM-B|2|Lift available|Enter FSKTM Block B through the Main Entrance (Level 1);Take the lift or stairs up to Level 2;BS3 is on Level 2 near the Student Lounge
+SLOUNGE|Student Lounge|Ruang Rehat Pelajar|Lounge;Student Area|FSKTM-B|2|Lift available|Enter FSKTM Block B through the Main Entrance (Level 1);Take the lift or stairs up to Level 2;The Student Lounge is on Level 2
+MM1|Micro Computer Lab 1|Makmal Mikro 1|MM 1;Lab 1|FSKTM-A|2|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);Follow the 'To Block A' link on Level 1 - it brings you to Block A Level 2;MM1 is on Block A Level 2
+MM3|Micro Computer Lab 3|Makmal Mikro 3|MM 3;Lab 3|FSKTM-A|2|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);Follow the 'To Block A' link on Level 1 - it brings you to Block A Level 2;MM3 is on Block A Level 2
+ML|Advanced Lab (Postgraduate Lab)|Makmal Lanjutan|ML Lab;Postgraduate Lab|FSKTM-A|2|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);Follow the 'To Block A' link on Level 1 - it brings you to Block A Level 2;Makmal Lanjutan (ML) is on Block A Level 2
+CCNA|CCNA Lab|Makmal CCNA|Cisco Lab;Network Lab|FSKTM-A|2|Step-free|Enter FSKTM Block B through the Main Entrance (Level 1);Follow the 'To Block A' link on Level 1 - it brings you to Block A Level 2;The CCNA Lab is on Block A Level 2 near the bridge to Block B
+BK1|Lecture Room 1|Bilik Kuliah 1|BK 1;Lecturer Room 1|FSKTM-A|1|Stairs only|Go to FSKTM Block A Level 2 (from Block B Level 1 follow the 'To Block A' link);Take the stairs down to Level 1;BK1 is on Level 1 near the lobby and The Cube
+CUBE|The Cube (FSKTM)|The Cube (FSKTM)|Cube|FSKTM-A|1|Stairs only|Go to FSKTM Block A Level 2 (from Block B Level 1 follow the 'To Block A' link);Take the stairs down to Level 1;The Cube is an open space on Level 1 next to BK1
+BK2|Lecture Room 2|Bilik Kuliah 2|BK 2;Lecturer Room 2|FSKTM-A|3|Stairs only|Go to FSKTM Block A Level 2 (from Block B Level 1 follow the 'To Block A' link);Take the stairs up to Level 3;BK2 is on Level 3 next to the foyer
+SURAU-W|Prayer Room (Women)|Surau Wanita|Surau;Ladies Surau|FSKTM-A|2|Step-free|Go to FSKTM Block A Level 2 (from Block B Level 1 follow the 'To Block A' link);The women's surau is on Block A Level 2
+SURAU-M|Prayer Room (Men)|Surau Lelaki|Surau;Mens Surau|FSKTM-A|3|Stairs only|Go to FSKTM Block A Level 2 (from Block B Level 1 follow the 'To Block A' link);Take the stairs up to Level 3;The men's surau is on Block A Level 3
+BS1|Seminar Room 1|Bilik Seminar 1|BS 1;SR1|FSKTM-B|?|Check on site|BS1 is not shown on the faculty floor plan;Ask at the FSKTM office in Block B for directions
+BS2|Seminar Room 2|Bilik Seminar 2|BS 2;SR2|FSKTM-B|?|Check on site|BS2 is not shown on the faculty floor plan;Ask at the FSKTM office in Block B for directions
+BMF|Faculty Meeting Room|Bilik Mesyuarat Fakulti|BMF Room|FSKTM-B|?|Check on site|BMF is not shown on the faculty floor plan;Ask at the FSKTM office in Block B for directions
+# FSKTM area places (from OpenStreetMap)
+KAFE|Kafe Buana|Kafe Buana|Cafe;Kafe;Buana;Canteen;Kantin|KAFE|Ground|Step-free|From Block A, take the footpath to the east road;Walk north along the east road and turn right on the footpath to Kafe Buana
+BUS|Bus Stop: Fakulti Sains Komputer|Hentian Bas: Fakulti Sains Komputer|Bus Stop;Hentian Bas;Bas|BUS|Ground|Step-free|The bus stop is on Lingkaran Wawasan, in front of FSKTM, south-west of Block A
+PARK-OPEN|FSKTM Open Car Park|Tempat Letak Kereta Terbuka FSKTM|Parking;Car Park;Parkir|PARK-OPEN|Ground|Step-free|Take the inner road north from the lecture halls, or the east road north from Block A;The open car park is at the north end of the faculty
+PARK-A|Car Park (Block A)|Tempat Letak Kereta (Blok A)|Parking A;Car Park A|PARK-A|Ground|Step-free|The car park is directly south of Block A (M16);Note: the faculty asks students not to park in front of the buildings - check the signs
