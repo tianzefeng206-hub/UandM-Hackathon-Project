@@ -1,0 +1,24 @@
+# UM Campus Compass - AI settings
+#
+# SECURITY: the real API key is NOT stored in this file any more.
+# 1. Put your real key in your PRIVATE key file (outside the project, never zipped or pushed):
+#      Windows: C:\Users\<you>\.umcampuscompass\api_key.txt   (one line: just the key)
+#   Protect it so only your Windows account can read it. AIHelper reads it automatically.
+#   (Optional: set the environment variable UM_AI_API_KEY instead - it is checked first.)
+# 2. Keep PUT_YOUR_API_KEY_HERE below, so no real key ever travels with the project or GitHub.
+# 3. Give evaluators config.example.txt and these instructions.
+#
+# The app uses the common "chat completions" format (OpenAI-compatible).
+# Option A - the provider given in the hackathon guide (e.g. ILMUCode): use its address and model name.
+# Option B - Google Gemini (has a free tier). Get a key in Google AI Studio, then use:
+#   API_URL=https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+#   MODEL=<a model name listed in Google AI Studio, e.g. a "flash" model>
+# Option C - OpenAI:
+#   API_URL=https://api.openai.com/v1/chat/completions
+#   MODEL=gpt-4o-mini
+#
+# If the key is missing or there is no internet, the AI Assistant shows offline answers
+# and the rest of the app keeps working.
+API_URL=https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+API_KEY=PUT_YOUR_API_KEY_HERE
+MODEL=gemini-3.5-flash-lite

@@ -1,0 +1,3 @@
+# username|Student Pass expiry date (yyyy-mm-dd)
+student|2027-02-20
+123|2027-06-21

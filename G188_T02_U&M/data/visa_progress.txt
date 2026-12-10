@@ -1,0 +1,11 @@
+# username|stepId  (steps the student has ticked)
+student|S1
+123|S1
+123|S2
+123|S3
+123|S4
+123|S5
+123|S7
+123|S6
+123|S8
+123|S9
