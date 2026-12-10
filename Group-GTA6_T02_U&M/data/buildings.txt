@@ -1,9 +1,0 @@
-# code|nameEN|nameMS|type|onMap(yes/no)|x|y|width|height   (map is 600 x 539 units; onMap=no = outside the FSKTM map picture)
-FSKTM-DK|FSKTM Lecture Halls (Dewan Kuliah) - next to Block B|Dewan Kuliah FSKTM - sebelah Blok B|Faculty|yes|136|156|71|115
-FSKTM-B|FSKTM Block B, M15 (Faculty of Computer Science and Information Technology)|FSKTM Blok B, M15 (Fakulti Sains Komputer dan Teknologi Maklumat)|Faculty|yes|209|158|66|106
-FSKTM-A|FSKTM Block A, M16 (Faculty of Computer Science and Information Technology)|FSKTM Blok A, M16 (Fakulti Sains Komputer dan Teknologi Maklumat)|Faculty|yes|300|202|99|106
-KAFE|Kafe Buana|Kafe Buana|Facility|yes|428|105|60|60
-BUS|Bus Stop: Fakulti Sains Komputer|Hentian Bas: Fakulti Sains Komputer|Facility|yes|236|370|31|16
-PARK-OPEN|FSKTM Open Car Park|Tempat Letak Kereta Terbuka FSKTM|Facility|yes|318|25|170|87
-PARK-A|Car Park (Block A)|Tempat Letak Kereta (Blok A)|Facility|yes|252|316|122|77
-PARK-DK|Car Park (Lecture Halls)|Tempat Letak Kereta (Dewan Kuliah)|Facility|yes|167|275|56|58

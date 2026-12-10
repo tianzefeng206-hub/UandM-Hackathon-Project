@@ -1,4 +1,0 @@
-# ROLE|username|password|fullName|extra (programme or office)
-ADMIN|admin|PBKDF2$64000$+k0WIIGJ3AmvS95ivXj9Wg==$oK/KPusyu71Jrq0GbrYy1vI49aAoqUrpQfwJYZeWwUo=|FSKTM Admin|FSKTM Office
-STUDENT|student|PBKDF2$64000$9V4kGxoDpDOeoNiCJkPBrg==$kkJHc/k3lj4neoSK9tMo/1UT5K48PiHGMntLJpkkcg4=|Demo Student|Software Engineering
-STUDENT|123|PBKDF2$64000$5u4ESP24cEwtOc+iGv221w==$c9C6aZGYOqFj0SA6Y/6pBlpu9PzYsBUjYReOOjecUD4=|Oscar|Software Engineering
