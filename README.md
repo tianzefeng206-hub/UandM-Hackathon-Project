@@ -1,6 +1,6 @@
 # U&M (UandM) - FSKTM Student Helper
 
-WIX1002 group assignment + FOP Hackathon 2026 - Track: Campus Life & Student Service - SDG 4 (Quality Education) - Group:GTA6
+WIX1002 group assignment + FOP Hackathon 2026 - Track: Campus Life & Student Service - SDG 4 (Quality Education) - Group188:GTA6
 
 A Java Swing app that helps FSKTM students organise campus information in one place:
 a calendar (classes, assignment deadlines, exams, campus events), a Student Pass renewal guide,
